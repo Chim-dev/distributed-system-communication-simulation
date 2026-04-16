@@ -1,0 +1,15 @@
+Nama: Andi, Umur: 21, Jurusan: Informatika
+Nama: Budi, Umur: 22, Jurusan: Sistem Informasi
+Nama: Citra, Umur: 20, Jurusan: Teknik Elektro
+Nama: Dewa, Umur: 23, Jurusan: Teknik Industri
+Nama: Eka, Umur: 21, Jurusan: Informatika
+Nama: Fajar, Umur: 24, Jurusan: Teknik Sipil
+Nama: Gina, Umur: 22, Jurusan: Manajemen
+Nama: Hadi, Umur: 23, Jurusan: Akuntansi
+Nama: Intan, Umur: 21, Jurusan: Informatika
+Nama: Joko, Umur: 25, Jurusan: Teknik Mesin
+Nama: Kiki, Umur: 20, Jurusan: Desain Komunikasi Visual
+Nama: Lala, Umur: 22, Jurusan: Psikologi
+Nama: Made, Umur: 23, Jurusan: Pariwisata
+Nama: Nanda, Umur: 21, Jurusan: Informatika
+Nama: Oki, Umur: 24, Jurusan: Teknik Lingkungan
